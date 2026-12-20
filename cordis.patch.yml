@@ -1,0 +1,12 @@
+- insert:
+    - id: desktop-dispatch
+      name: 'dsh-desktop-dispatch'
+      config:
+        enabled: true
+        dispatchRoot: ''
+        pollMs: 3000
+        maxConcurrent: 1
+        defaultPermissionPreset: null
+        defaultApprovalPolicy: never
+        statusPath: ''
+        logPath: ''

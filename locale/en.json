@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desktop Dispatch",
+    "description": "Watch <dispatchRoot>/desktop_inbox task cards, create a visible session in the target workspace, run it, and write the receipt back.",
+    "detail": "Host-side plugin with no separate process. Task card protocol dsh.desktop_dispatch/1; directory state machine desktop_inbox → processing → done|failed. Status file ~/.dsh/desktop-dispatch.status.json, log ~/.dsh/desktop-dispatch.log. Disabling stops scanning; already-running sessions are unaffected."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "桌面端前台派单",
+    "description": "监听 <dispatchRoot>/desktop_inbox 的任务单，在指定工作区新建可见会话并自动开跑，完成后写回执。",
+    "detail": "宿主内插件，无独立进程。任务单协议 dsh.desktop_dispatch/1；目录状态机 desktop_inbox → processing → done|failed。状态文件 ~/.dsh/desktop-dispatch.status.json，日志 ~/.dsh/desktop-dispatch.log。停用后不再扫描，已在跑的会话不受影响。"
+  }
+}

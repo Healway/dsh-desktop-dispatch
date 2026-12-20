@@ -1,0 +1,43 @@
+{
+  "name": "dsh-desktop-dispatch",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Watch a folder of JSON task cards and turn each one into a visible DeepSeek Harness desktop session.",
+  "license": "MIT",
+  "author": "Healway",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Healway/dsh-desktop-dispatch.git"
+  },
+  "homepage": "https://github.com/Healway/dsh-desktop-dispatch#readme",
+  "bugs": {
+    "url": "https://github.com/Healway/dsh-desktop-dispatch/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "desktop",
+    "dispatch",
+    "task-queue",
+    "automation"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
